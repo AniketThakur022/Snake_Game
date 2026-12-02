@@ -1,0 +1,27 @@
+{
+  "name": "serpent-league",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A 3D snake game with a tiered league, AI rival races and eight difficulty levels.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "balance": "vitest run --config scripts/vitest.config.ts scripts/balance.test.ts --silent=false",
+    "arenas": "vitest run --config scripts/vitest.config.ts scripts/print-arenas.test.ts --silent=false"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/three": "^0.187.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}
